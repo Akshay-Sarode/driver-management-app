@@ -1,0 +1,27 @@
+[
+  {
+    "id": "trip_001",
+    "driverId": "driver_123",
+    "vehicleId": "vehicle_A",
+    "startOdometerImage": "url_to_image",
+    "startGps": "37.7749,-122.4194",
+    "startTime": "2023-10-24T08:00:00Z",
+    "startKm": 10050.0,
+    "status": "ACTIVE"
+  },
+  {
+    "id": "trip_002",
+    "driverId": "driver_123",
+    "vehicleId": "vehicle_B",
+    "startOdometerImage": "url_to_image",
+    "endOdometerImage": "url_to_image_end",
+    "startGps": "37.7749,-122.4194",
+    "endGps": "37.8044,-122.2711",
+    "startTime": "2023-10-23T09:00:00Z",
+    "endTime": "2023-10-23T11:00:00Z",
+    "startKm": 5000.0,
+    "endKm": 5045.0,
+    "totalKm": 45.0,
+    "status": "COMPLETED"
+  }
+]
